@@ -8,12 +8,12 @@
        bugSubmissions
 
    NO DATA IS READ FROM:
-   - Flask analytics API
+   - Flask Analytics API
    - SQLite
    - JSON files
    - JSONL files
    - localStorage
-   - backend analytics database
+   - backend Analytics database
 
    EVERYTHING ON THIS PAGE IS CALCULATED FROM FIREBASE.
 ========================================================= */
@@ -59,7 +59,7 @@ let filteredBugRecords =
 let selectedSubmittedBug =
     null;
 
-let analyticsLoading =
+let AnalyticsLoading =
     false;
 
 let growthLoading =
@@ -179,13 +179,13 @@ function updateFirebaseStatus(
 
     const possibleIds = [
 
-        "analyticsStatus",
+        "AnalyticsStatus",
 
         "statusBadge",
 
         "firebaseStatus",
 
-        "analyticsStatusBadge"
+        "AnalyticsStatusBadge"
 
     ];
 
@@ -239,7 +239,7 @@ function updateFirebaseStatus(
 
     document
         .querySelectorAll(
-            "[data-analytics-status]"
+            "[data-Analytics-status]"
         )
         .forEach(
             element => {
@@ -2190,12 +2190,12 @@ function renderFirebaseAnalytics(
 
 async function loadAnalytics() {
 
-    if (analyticsLoading) {
+    if (AnalyticsLoading) {
         return;
     }
 
 
-    analyticsLoading =
+    AnalyticsLoading =
         true;
 
 
@@ -2314,7 +2314,7 @@ async function loadAnalytics() {
 
     } finally {
 
-        analyticsLoading =
+        AnalyticsLoading =
             false;
 
     }
@@ -3252,7 +3252,7 @@ async function submitGrowth() {
 
 
         /*
-           Refresh Firebase analytics.
+           Refresh Firebase Analytics.
         */
 
         renderFirebaseAnalytics(
