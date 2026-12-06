@@ -74,8 +74,9 @@ function initializeLogout() {
                 /*
                  * Redirect to the separate login page.
                  */
-                window.location.href =
-                    "../login/login.html";
+                window.location.replace(
+                    "/login/login.html"
+                );
 
 
             } catch (error) {
