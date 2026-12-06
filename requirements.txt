@@ -1,8 +1,4 @@
-Flask
-flask-cors
-gunicorn
-numpy
-pandas
-faiss-cpu
-sentence-transformers
-scikit-learn
+Flask==3.1.2
+flask-cors==5.0.1
+gunicorn==23.0.0
+numpy==2.2.6
