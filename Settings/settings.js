@@ -75,7 +75,7 @@ function initializeLogout() {
                  * Redirect to the separate login page.
                  */
                 window.location.href =
-                    "../Login/login.html";
+                    "../login/login.html";
 
 
             } catch (error) {
@@ -974,7 +974,7 @@ function showStatus(message) {
 
 
     status.textContent =
-        "✓ " + message;
+        "âœ“ " + message;
 
 
     status.style.opacity =
@@ -991,7 +991,7 @@ function showStatus(message) {
             () => {
 
                 status.textContent =
-                    "✓ Settings are automatically saved";
+                    "âœ“ Settings are automatically saved";
 
             },
             2200
