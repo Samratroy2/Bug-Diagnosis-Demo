@@ -5,7 +5,7 @@
 =========================================================
 */
 
-const API_BASE_URL = "";
+const API_BASE_URL = "https://bug-diagnosis-backend-aarg.onrender.com";
 
 const RECORDS_PER_PAGE = 20;
 

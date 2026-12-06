@@ -1,0 +1,16 @@
+{
+  "hosting": {
+    "site": "bug-detection-26e4d",
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      ".firebaserc",
+      "**/.*",
+      "**/node_modules/**",
+      "backend/**",
+      "data/**",
+      "requirements.txt",
+      ".python-version"
+    ]
+  }
+}

@@ -18,8 +18,7 @@ import {
    CONFIGURATION
    ============================================================ */
 
-const API_BASE_URL =
-    "";
+const API_BASE_URL = "https://bug-diagnosis-backend-aarg.onrender.com";
 
 const MAX_FILE_SIZE =
     10 * 1024 * 1024;
